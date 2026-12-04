@@ -1,0 +1,229 @@
+@import 'tailwindcss';
+
+:root {
+  --ink: #14201c;
+  --paper: #e8f0e4;
+  --moss: #1f6b4a;
+  --moss-deep: #0f3d2c;
+  --sand: #d4a15a;
+  --clay: #b85c38;
+  --mist: #9bb5a4;
+  --trail: #2a4538;
+  --glow: #f2e6c9;
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(212, 161, 90, 0.28), transparent 55%),
+    radial-gradient(900px 500px at 90% 0%, rgba(31, 107, 74, 0.22), transparent 50%),
+    linear-gradient(165deg, #eef5ea 0%, #dfece0 42%, #c9dccf 100%);
+  background-attachment: fixed;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.35;
+  background-image:
+    linear-gradient(rgba(20, 32, 28, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 32, 28, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(circle at center, black 40%, transparent 85%);
+}
+
+.brand-font {
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+}
+
+.trail-card {
+  background: rgba(242, 230, 201, 0.72);
+  border: 1px solid rgba(42, 69, 56, 0.16);
+  box-shadow: 0 18px 40px rgba(15, 61, 44, 0.12);
+  backdrop-filter: blur(8px);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--moss) 0%, var(--moss-deep) 100%);
+  color: #f4fff8;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.05);
+}
+
+.btn-accent {
+  background: linear-gradient(135deg, var(--clay) 0%, #8f3d22 100%);
+  color: #fff8f2;
+}
+
+/* —— 刘晓艳行动 / 三角洲风格战术战场 —— */
+.delta-skin {
+  color: #f4efe4;
+  background:
+    radial-gradient(900px 420px at 15% 0%, rgba(212, 161, 90, 0.18), transparent 55%),
+    radial-gradient(700px 380px at 90% 10%, rgba(180, 60, 40, 0.16), transparent 50%),
+    linear-gradient(160deg, #12160f 0%, #1a2218 45%, #0d120e 100%);
+}
+
+.delta-skin::before {
+  opacity: 0.22;
+  background-image:
+    linear-gradient(rgba(240, 217, 168, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(240, 217, 168, 0.05) 1px, transparent 1px);
+}
+
+.delta-panel {
+  background: linear-gradient(160deg, rgba(24, 30, 22, 0.92), rgba(12, 16, 12, 0.88));
+  border: 1px solid rgba(212, 161, 90, 0.28);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.delta-arena {
+  position: relative;
+  border: 1px solid rgba(212, 161, 90, 0.35);
+  background: #0b0f0c;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.delta-arena-sky {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(48, 62, 42, 0.55) 0%, rgba(18, 24, 16, 0.2) 40%, rgba(8, 10, 8, 0.9) 100%),
+    repeating-linear-gradient(
+      -18deg,
+      rgba(212, 161, 90, 0.04) 0 2px,
+      transparent 2px 14px
+    );
+}
+
+.delta-arena-fog {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 42%;
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.55));
+  pointer-events: none;
+}
+
+.delta-operator-body,
+.delta-hostile-body {
+  width: 72px;
+  height: 110px;
+  margin: 0 auto;
+  position: relative;
+  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.45));
+}
+
+.delta-operator-body {
+  background:
+    linear-gradient(180deg, #c6a15a 0 14px, transparent 14px),
+    linear-gradient(180deg, transparent 14px, #3f5d48 14px 58px, #2a3d30 58px 110px);
+  clip-path: polygon(30% 0, 70% 0, 78% 16%, 72% 28%, 86% 70%, 70% 70%, 66% 100%, 34% 100%, 30% 70%, 14% 70%, 28% 28%, 22% 16%);
+}
+
+.delta-operator-body::after {
+  content: '';
+  position: absolute;
+  left: 54px;
+  top: 42px;
+  width: 34px;
+  height: 8px;
+  background: #8d9290;
+  transform: rotate(8deg);
+  box-shadow: 18px 0 0 -1px #c7ccc8;
+}
+
+.delta-hostile-body {
+  background:
+    linear-gradient(180deg, #8a3d32 0 14px, transparent 14px),
+    linear-gradient(180deg, transparent 14px, #5a2f2a 14px 58px, #3a1d1a 58px 110px);
+  clip-path: polygon(28% 0, 72% 0, 80% 18%, 74% 30%, 88% 72%, 68% 72%, 64% 100%, 36% 100%, 32% 72%, 12% 72%, 26% 30%, 20% 18%);
+}
+
+.delta-crosshair {
+  width: 54px;
+  height: 54px;
+  border: 1px solid rgba(212, 161, 90, 0.55);
+  border-radius: 50%;
+  position: relative;
+  opacity: 0.75;
+}
+
+.delta-crosshair::before,
+.delta-crosshair::after {
+  content: '';
+  position: absolute;
+  background: rgba(212, 161, 90, 0.85);
+}
+
+.delta-crosshair::before {
+  width: 1px;
+  height: 100%;
+  left: 50%;
+  top: 0;
+}
+
+.delta-crosshair::after {
+  height: 1px;
+  width: 100%;
+  top: 50%;
+  left: 0;
+}
+
+.delta-muzzle {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(255, 220, 120, 0.1), #ffe08a 40%, #fff7d2 60%, rgba(255, 120, 80, 0.2));
+  box-shadow: 0 0 16px rgba(255, 200, 80, 0.8);
+  transform-origin: left center;
+}
+
+.delta-hitmark {
+  position: absolute;
+  font-family: 'Space Grotesk', monospace;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: #ffefc2;
+  text-shadow: 0 0 12px rgba(255, 120, 60, 0.8);
+  pointer-events: none;
+}
+
+.delta-damage-flash {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 60%, rgba(255, 60, 40, 0.35), transparent 55%);
+  pointer-events: none;
+  animation: deltaFlash 0.45s ease-out;
+}
+
+@keyframes deltaFlash {
+  from {
+    opacity: 0.9;
+  }
+  to {
+    opacity: 0;
+  }
+}

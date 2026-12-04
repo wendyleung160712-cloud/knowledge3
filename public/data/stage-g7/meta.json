@@ -1,0 +1,23 @@
+{
+  "id": "stage-g7",
+  "label": "广州初一知识游击战",
+  "coreGrade": 7,
+  "nextGrade": 8,
+  "topicCount": 543,
+  "coreCount": 444,
+  "ancestorCount": 99,
+  "depCount": 354,
+  "questionCount": 2220,
+  "pavingEdgeCount": 66,
+  "subjects": [
+    "biology",
+    "chinese",
+    "english",
+    "geography",
+    "history",
+    "math",
+    "morality"
+  ],
+  "source": "cn-math-taxonomy v2026.11.27",
+  "license": "CC BY-NC 4.0"
+}

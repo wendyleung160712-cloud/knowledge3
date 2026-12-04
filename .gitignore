@@ -1,0 +1,8 @@
+node_modules
+dist
+tmp
+.DS_Store
+*.local
+.vite
+# 原作资源很大，默认不进 git；本地用 scripts/fetch-liuxiaoyan.mjs 拉取
+public/liuxiaoyan-action/
