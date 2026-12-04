@@ -1,0 +1,21 @@
+{
+  "id": "stage-g3",
+  "label": "广州三年级知识游击战",
+  "coreGrade": 3,
+  "nextGrade": 4,
+  "topicCount": 347,
+  "coreCount": 277,
+  "ancestorCount": 70,
+  "depCount": 225,
+  "questionCount": 1388,
+  "pavingEdgeCount": 32,
+  "subjects": [
+    "chinese",
+    "english",
+    "math",
+    "morality",
+    "science"
+  ],
+  "source": "cn-math-taxonomy v2026.11.27",
+  "license": "CC BY-NC 4.0"
+}

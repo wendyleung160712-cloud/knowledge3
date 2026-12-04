@@ -1,0 +1,5 @@
+《刘晓艳行动》由 Git源宝团队制作。
+本目录为官方网页版资源的本地镜像，用于知识小径嵌入。
+源码：https://github.com/gityuanbao/liuxiaoyan-action
+版权：见上游 COPYRIGHT.md
+读音文件来自官方 Pages speech/；缺失词使用浏览器 SpeechSynthesis 兜底（知识小径补丁）。

@@ -1,0 +1,196 @@
+{
+  "edges": [
+    {
+      "fromId": "cnm_p059",
+      "toId": "cnm_p110",
+      "toName": "四则运算各部分间的关系",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p074",
+      "toId": "cnm_p086",
+      "toName": "两位数乘两位数",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p099",
+      "toId": "cnm_p100",
+      "toName": "角的度量",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p099",
+      "toId": "cnm_p127",
+      "toName": "轴对称",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p101",
+      "toId": "cnm_p103",
+      "toName": "垂直",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p101",
+      "toId": "cnm_p232",
+      "toName": "平角、周角和角的分类",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p083",
+      "toId": "cnm_p106",
+      "toName": "除数是两位数的除法",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p084",
+      "toId": "cnm_p111",
+      "toName": "常见数量关系",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p085",
+      "toId": "cnm_p108",
+      "toName": "条形统计图",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p093",
+      "toId": "cnm_p118",
+      "toName": "小数的意义",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p094",
+      "toId": "cnm_p125",
+      "toName": "小数加减法",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cne_p036",
+      "toId": "cne_p073",
+      "toName": "is 和 are 说明人在哪里",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cne_p052",
+      "toId": "cne_p097",
+      "toName": "These are 与 Those are",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cne_p020",
+      "toId": "cne_p200",
+      "toName": "从农场到餐桌的食物",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnc_p175",
+      "toId": "cnc_p319",
+      "toName": "阅读《宝葫芦的秘密》（节选）",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnc_p190",
+      "toId": "cnc_p251",
+      "toName": "古诗《题西林壁》",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnc_p195",
+      "toId": "cnc_p272",
+      "toName": "文言文《王戎不取道旁李》",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnc_p204",
+      "toId": "cnc_p240",
+      "toName": "阅读《观潮》",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnc_p206",
+      "toId": "cnc_p273",
+      "toName": "语文园地七·关联词：因为所以、虽然但是",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnc_p206",
+      "toId": "cnc_p264",
+      "toName": "习作：生活万花筒 ·把景物/事情写具体",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnc_p207",
+      "toId": "cnc_p257",
+      "toName": "阅读《精卫填海》",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnc_p226",
+      "toId": "cnc_p264",
+      "toName": "习作：生活万花筒 ·把景物/事情写具体",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p219",
+      "toId": "cnm_p231",
+      "toName": "乘法模型",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p071",
+      "toId": "cnm_p114",
+      "toName": "加法交换律和结合律",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p053",
+      "toId": "cnm_p096",
+      "toName": "亿以内数的认识",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p023",
+      "toId": "cnm_p113",
+      "toName": "从不同方向观察物体",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p033",
+      "toId": "cnm_p125",
+      "toName": "小数加减法",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p049",
+      "toId": "cnm_p235",
+      "toName": "寻找宝藏",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnc_p090",
+      "toId": "cnc_p287",
+      "toName": "语文园地一·形声字：清、晴、情、请",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cns_p040",
+      "toId": "cns_p101",
+      "toName": "空气能占据空间吗",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnm_p029",
+      "toId": "cnm_p119",
+      "toName": "比较小数的大小",
+      "toGrade": 4
+    },
+    {
+      "fromId": "cnc_p059",
+      "toId": "cnc_p311",
+      "toName": "语文园地六·对话和双引号",
+      "toGrade": 4
+    }
+  ]
+}

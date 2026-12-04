@@ -1,0 +1,400 @@
+{
+  "edges": [
+    {
+      "fromId": "cnm_009",
+      "toId": "cnm_213",
+      "toName": "中位数与众数",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_017",
+      "toId": "cnm_163",
+      "toName": "同底数幂的除法",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_019",
+      "toId": "cnm_142",
+      "toName": "同底数幂的乘法",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_021",
+      "toId": "cnm_211",
+      "toName": "平均数",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_027",
+      "toId": "cnm_193",
+      "toName": "变量与常量",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_029",
+      "toId": "cnm_196",
+      "toName": "函数值",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_032",
+      "toId": "cnm_156",
+      "toName": "分式的概念",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_034",
+      "toId": "cnm_145",
+      "toName": "单项式乘多项式",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_035",
+      "toId": "cnm_149",
+      "toName": "乘法公式的综合运用",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_036",
+      "toId": "cnm_161",
+      "toName": "分式的加减",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_042",
+      "toId": "cnm_206",
+      "toName": "一次函数与一元一次方程",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_044",
+      "toId": "cnm_165",
+      "toName": "分式方程的解法与增根",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_045",
+      "toId": "cnm_166",
+      "toName": "分式方程的应用",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_053",
+      "toId": "cnm_110",
+      "toName": "三角形的概念与分类",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_054",
+      "toId": "cnm_111",
+      "toName": "三角形三边关系",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_054",
+      "toId": "cnm_141",
+      "toName": "综合与实践：最短路径问题",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_055",
+      "toId": "cnm_113",
+      "toName": "三角形的中线",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_055",
+      "toId": "cnm_133",
+      "toName": "线段垂直平分线的性质与判定",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_055",
+      "toId": "cnm_185",
+      "toName": "三角形的中位线",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_058",
+      "toId": "cnm_114",
+      "toName": "三角形的角平分线",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_058",
+      "toId": "cnm_127",
+      "toName": "基本尺规作图：作等角与角平分线",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_064",
+      "toId": "cnm_112",
+      "toName": "三角形的高",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_064",
+      "toId": "cnm_132",
+      "toName": "轴对称的性质",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_065",
+      "toId": "cnm_128",
+      "toName": "角平分线的性质",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_068",
+      "toId": "cnm_184",
+      "toName": "平行四边形的判定",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_069",
+      "toId": "cnm_115",
+      "toName": "三角形内角和定理",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_071",
+      "toId": "cnm_118",
+      "toName": "几何证明的基本格式",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_075",
+      "toId": "cnm_167",
+      "toName": "二次根式的概念与有意义的条件",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_075",
+      "toId": "cnm_174",
+      "toName": "勾股定理",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_078",
+      "toId": "cnm_179",
+      "toName": "用勾股定理在数轴上表示无理数",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_082",
+      "toId": "cnm_136",
+      "toName": "坐标系中的轴对称",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_082",
+      "toId": "cnm_197",
+      "toName": "函数的图象",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_086",
+      "toId": "cnm_204",
+      "toName": "一次函数图象的平移",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_088",
+      "toId": "cnm_208",
+      "toName": "一次函数与二元一次方程组",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_089",
+      "toId": "cnm_205",
+      "toName": "待定系数法求一次函数解析式",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_097",
+      "toId": "cnm_167",
+      "toName": "二次根式的概念与有意义的条件",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_097",
+      "toId": "cnm_207",
+      "toName": "一次函数与一元一次不等式",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_104",
+      "toId": "cnm_302",
+      "toName": "用样本平均数估计总体平均数",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_104",
+      "toId": "cnm_306",
+      "toName": "用样本方差估计总体的稳定性",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_106",
+      "toId": "cnm_217",
+      "toName": "数据的分组与由分组数据估计平均数",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cne_j002",
+      "toId": "cne_j137",
+      "toName": "意群停顿",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cne_j004",
+      "toId": "cne_j072",
+      "toName": "感叹句",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cne_j014",
+      "toId": "cne_j251",
+      "toName": "反身代词",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cne_j029",
+      "toId": "cne_j118",
+      "toName": "不定式作宾语",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cne_j041",
+      "toId": "cne_j155",
+      "toName": "although 引导让步",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cne_j045",
+      "toId": "cne_j134",
+      "toName": "用 can 发出邀请",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cne_j045",
+      "toId": "cne_j151",
+      "toName": "could 表示请求",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cne_j058",
+      "toId": "cne_j130",
+      "toName": "顺序词 first、next、then",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cne_j068",
+      "toId": "cne_j159",
+      "toName": "过去进行时",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cne_j088",
+      "toId": "cne_j159",
+      "toName": "过去进行时",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cne_j089",
+      "toId": "cne_j174",
+      "toName": "现在完成时",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cne_j094",
+      "toId": "cne_j100",
+      "toName": "一般过去时叙述假期",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cne_j095",
+      "toId": "cne_j174",
+      "toName": "现在完成时",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnh_j040",
+      "toId": "cnh_j044",
+      "toName": "鸦片战争",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cng_j004",
+      "toId": "cng_j031",
+      "toName": "疆域",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cng_j008",
+      "toId": "cng_j034",
+      "toName": "地形",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cng_j013",
+      "toId": "cng_j035",
+      "toName": "气候",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnb_j009",
+      "toId": "cnb_j054",
+      "toName": "无性生殖",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnb_j016",
+      "toId": "cnb_j064",
+      "toName": "人类的起源",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnb_j022",
+      "toId": "cnb_j065",
+      "toName": "进化与生物多样性",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnb_j025",
+      "toId": "cnb_j055",
+      "toName": "有性生殖",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnb_j030",
+      "toId": "cnb_j055",
+      "toName": "有性生殖",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_p128",
+      "toId": "cnm_120",
+      "toName": "全等图形与全等三角形",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_p127",
+      "toId": "cnm_131",
+      "toName": "轴对称图形与两个图形成轴对称",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_p129",
+      "toId": "cnm_211",
+      "toName": "平均数",
+      "toGrade": 8
+    },
+    {
+      "fromId": "cnm_p129",
+      "toId": "cnm_213",
+      "toName": "中位数与众数",
+      "toGrade": 8
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "g3": {
+    "name": "广州三上PEP",
+    "count": 61,
+    "skipped": 0,
+    "importUrl": "/wordbooks/广州三年级-三上.lxya.json",
+    "downloadUrl": "/wordbooks/广州三年级-三上.json"
+  },
+  "g7": {
+    "name": "沪教初一七上",
+    "count": 331,
+    "skipped": 1,
+    "importUrl": "/wordbooks/广州初一-七上.lxya.json",
+    "downloadUrl": "/wordbooks/广州初一-七上.json"
+  }
+}
